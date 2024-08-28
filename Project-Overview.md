@@ -46,6 +46,7 @@
 
 ## Shared Material
 - I plan to leverage the following portions of the project from other coursework:
+  - [Completed Assignments from ECEA 5305 to 5306](https://github.com/cu-ecen-aeld/assignments-3-and-later-Dexatr)
   - [Final Project from Real-Time Embedded Systems ECEA 5318 Course](https://github.com/Dexatr/5318).
 
 ## Source Code Organization
