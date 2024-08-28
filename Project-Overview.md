@@ -32,6 +32,7 @@
 - I plan to use the following open source projects/packages:
   - [OpenCV](https://opencv.org/)
   - [Angetube 4K Streaming Webcam](https://angetube.com/products/4k-streaming-webcam-con-ai-tracking-913)
+  - [Yocto Project](https://www.yoctoproject.org/)
 
 ## Previously Discussed Content
 - I do not plan to use content from previous assignments.
