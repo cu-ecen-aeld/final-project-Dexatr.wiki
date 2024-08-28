@@ -13,7 +13,7 @@
   - To create a foundation for future projects involving computer vision and image analysis.
 
 ### Diagram
-![Block Diagram](https://raw.githubusercontent.com/cu-ecen-aeld/final-project-Dexatr/main/blockdiagram.drawio.png)
+![Block Diagram](https://raw.githubusercontent.com/cu-ecen-aeld/final-project-Dexatr/main/.a/blockdiagram.drawio.png)
 
 ## Team
 
