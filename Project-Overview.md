@@ -33,6 +33,7 @@
   - [OpenCV](https://opencv.org/)
   - [Angetube 4K Streaming Webcam](https://angetube.com/products/4k-streaming-webcam-con-ai-tracking-913)
   - [Yocto Project](https://www.yoctoproject.org/)
+  - [Final Project from Real-Time Embedded Systems ECEA 5318 Course](https://github.com/Dexatr/5318).
 
 ## Previously Discussed Content
 - I do not plan to use content from previous assignments.
@@ -44,7 +45,7 @@
 
 ## Shared Material
 - I plan to leverage the following portions of the project from other coursework:
-  - Project from Real-Time Embedded Systems Project.
+  - [Final Project from Real-Time Embedded Systems ECEA 5318 Course](https://github.com/Dexatr/5318).
 
 ## Source Code Organization
 - **Main System Repository**: [Link to repository](https://github.com/cu-ecen-aeld/final-project-Dexatr)
