@@ -20,17 +20,17 @@
 - Mohmoud Mohamed (Dexatr) - Project Leader Developer
 
 ## Target Build System
-- I plan to use **Yocto** for my project.
+- I plan to use **Buildroot** for my project.
 
 ## Hardware Platform
 - **Selected Platform**: I have chosen the **Raspberry Pi 4** for my project.
-- **Support Details**: The Raspberry Pi 4 is well-supported by both Yocto and OpenCV.
+- **Support Details**: The Raspberry Pi 4 is well-supported by both Buildroot and V4L2.
 - **Hardware Borrowing**: I plan to source the Raspberry Pi 4 hardware myself.
-- **Yocto**: Yocto integrates into this project by creating a custom Linux distribution tailored for the Raspberry Pi 4, including the necessary dependencies for OpenCV and support for the Angetube 4K Streaming Webcam. This setup enables the image processing application to run efficiently on the Raspberry Pi, optimizing system resources and providing a streamlined environment configured for real-time performance.
+- **Buildroot**: Buildroot integrates into this project by creating a custom Linux distribution tailored for the Raspberry Pi 4, including the necessary dependencies for V4L2 and support for the Angetube 4K Streaming Webcam. This setup enables the image processing application to run efficiently on the Raspberry Pi, optimizing system resources and providing a streamlined environment configured for real-time performance.
 
 ## Open Source Projects Used
 - I plan to use the following open source projects/packages:
-  - [OpenCV](https://opencv.org/)
+  - [V4L2](https://www.kernel.org/doc/html/v4.9/media/uapi/v4l/v4l2.html)
   - [Angetube 4K Streaming Webcam](https://angetube.com/products/4k-streaming-webcam-con-ai-tracking-913)
   - [Yocto Project](https://www.yoctoproject.org/)
   - [Completed Assignments from ECEA 5305 to 5306](https://github.com/cu-ecen-aeld/assignments-3-and-later-Dexatr)
@@ -51,7 +51,7 @@
 
 ## Source Code Organization
 - **Main System Repository**: [Link to repository](https://github.com/cu-ecen-aeld/final-project-Dexatr)
-- **Yocto Project 5.0**: [Link to releases](https://www.yoctoproject.org/development/releases/)
+- **Buildroot Latest Release**: [Link to releases](https://buildroot.org/download.html)
 
 ## Schedule Page
 Link to [Schedule Page](https://github.com/users/Dexatr/projects/1/views/1)
