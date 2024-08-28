@@ -4,12 +4,12 @@
 ### Goals and Motivation
 - **Goals**: 
   - Develop an image processing application that captures images from a Angetube 4K Streaming Webcam connected to a Raspberry Pi 4.
-  - Implement various image processing techniques using OpenCV.
+  - Implement various image processing techniques using V4L2.
   - Enable real-time image processing and analysis on the Raspberry Pi.
 
 - **Motivation**: 
   - To explore and utilize the capabilities of Raspberry Pi for image processing.
-  - To gain hands-on experience with OpenCV and understand its practical applications.
+  - To gain hands-on experience with V4L2 and understand its practical applications.
   - To create a foundation for future projects involving computer vision and image analysis.
 
 ### Diagram
@@ -42,7 +42,7 @@
 ## New Content
 - I plan to cover the following new content in my project:
   - **Items discussed in class but not included in previous assignments**: Real-time image processing techniques such as the [Sobel algorithm](https://en.wikipedia.org/wiki/Sobel_operator).
-  - **Items not yet discussed in class**: Integration of Angetube 4K Streaming Webcam with Raspberry Pi using OpenCV.
+  - **Items not yet discussed in class**: Integration of Angetube 4K Streaming Webcam with Raspberry Pi using V4L2.
 
 ## Shared Material
 - I plan to leverage the following portions of the project from other coursework:
