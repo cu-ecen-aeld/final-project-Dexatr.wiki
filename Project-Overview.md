@@ -26,6 +26,7 @@
 - **Selected Platform**: I have chosen the **Raspberry Pi 4** for my project.
 - **Support Details**: The Raspberry Pi 4 is well-supported by both Yocto and OpenCV.
 - **Hardware Borrowing**: I plan to source the Raspberry Pi 4 hardware myself.
+- **Yocto**: Yocto integrates into this project by creating a custom Linux distribution tailored for the Raspberry Pi 4, including the necessary dependencies for OpenCV and support for the Angetube 4K Streaming Webcam. This setup enables the image processing application to run efficiently on the Raspberry Pi, optimizing system resources and providing a streamlined environment configured for real-time performance.
 
 ## Open Source Projects Used
 - I plan to use the following open source projects/packages:
