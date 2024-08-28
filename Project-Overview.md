@@ -40,7 +40,7 @@
 
 ## New Content
 - I plan to cover the following new content in my project:
-  - **Items discussed in class but not included in previous assignments**: Real-time image processing techniques.
+  - **Items discussed in class but not included in previous assignments**: Real-time image processing techniques such as the [Sobel algorithm](https://en.wikipedia.org/wiki/Sobel_operator).
   - **Items not yet discussed in class**: Integration of Angetube 4K Streaming Webcam with Raspberry Pi using OpenCV.
 
 ## Shared Material
