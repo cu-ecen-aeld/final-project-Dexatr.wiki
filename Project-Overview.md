@@ -3,7 +3,7 @@
 ## Overview
 ### Goals and Motivation
 - **Goals**: 
-  - Develop an image processing application that captures images from a NexiGo N60 Webcam connected to a Raspberry Pi 4.
+  - Develop an image processing application that captures images from a Angetube 4K Streaming Webcam connected to a Raspberry Pi 4.
   - Implement various image processing techniques using OpenCV.
   - Enable real-time image processing and analysis on the Raspberry Pi.
 
@@ -30,7 +30,7 @@
 ## Open Source Projects Used
 - I plan to use the following open source projects/packages:
   - [OpenCV](https://opencv.org/)
-  - [Nexigo N60 Webcam](https://www.nexigo.com/products/n60-1080p-webcam)
+  - [Angetube 4K Streaming Webcam](https://angetube.com/products/4k-streaming-webcam-con-ai-tracking-913)
 
 ## Previously Discussed Content
 - I do not plan to use content from previous assignments.
@@ -38,7 +38,7 @@
 ## New Content
 - I plan to cover the following new content in my project:
   - **Items discussed in class but not included in previous assignments**: Real-time image processing techniques.
-  - **Items not yet discussed in class**: Integration of Nexigo N60 Webcam Webcam with Raspberry Pi using OpenCV.
+  - **Items not yet discussed in class**: Integration of Angetube 4K Streaming Webcam with Raspberry Pi using OpenCV.
 
 ## Shared Material
 - I plan to leverage the following portions of the project from other coursework:
