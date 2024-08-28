@@ -51,6 +51,7 @@
 
 ## Source Code Organization
 - **Main System Repository**: [Link to repository](https://github.com/cu-ecen-aeld/final-project-Dexatr)
+- **Yocto Project 5.0**: [Link to releases](https://www.yoctoproject.org/development/releases/)
 
 ## Schedule Page
 Link to [Schedule Page](https://github.com/users/Dexatr/projects/1/views/1)
