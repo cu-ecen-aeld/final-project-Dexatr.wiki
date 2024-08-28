@@ -33,10 +33,11 @@
   - [OpenCV](https://opencv.org/)
   - [Angetube 4K Streaming Webcam](https://angetube.com/products/4k-streaming-webcam-con-ai-tracking-913)
   - [Yocto Project](https://www.yoctoproject.org/)
+  - [Completed Assignments from ECEA 5305 to 5306](https://github.com/cu-ecen-aeld/assignments-3-and-later-Dexatr)
   - [Final Project from Real-Time Embedded Systems ECEA 5318 Course](https://github.com/Dexatr/5318).
 
 ## Previously Discussed Content
-- I do not plan to use content from previous assignments.
+- I plan to use my [Completed Assignments from ECEA 5305 to 5306](https://github.com/cu-ecen-aeld/assignments-3-and-later-Dexatr)
 
 ## New Content
 - I plan to cover the following new content in my project:
