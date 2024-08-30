@@ -20,13 +20,13 @@
 - Mohmoud Mohamed (Dexatr) - Project Leader Developer
 
 ## Target Build System
-- I plan to use **Buildroot** for my project.
+- I plan to use **Yocto** for my project.
 
 ## Hardware Platform
 - **Selected Platform**: I have chosen the **Raspberry Pi 4** for my project.
-- **Support Details**: The Raspberry Pi 4 is well-supported by both Buildroot and V4L2.
+- **Support Details**: The Raspberry Pi 4 is well-supported by both Yocto and V4L2.
 - **Hardware Borrowing**: I plan to source the Raspberry Pi 4 hardware myself.
-- **Buildroot**: Buildroot integrates into this project by creating a custom Linux distribution tailored for the Raspberry Pi 4, including the necessary dependencies for V4L2 and support for the Angetube 4K Streaming Webcam. This setup enables the image processing application to run efficiently on the Raspberry Pi, optimizing system resources and providing a streamlined environment configured for real-time performance.
+- **Yocto**: Yocto integrates into this project by creating a custom Linux distribution tailored for the Raspberry Pi 4, including the necessary dependencies for V4L2 and support for the Angetube 4K Streaming Webcam. This setup enables the image processing application to run efficiently on the Raspberry Pi, optimizing system resources and providing a streamlined environment configured for real-time performance.
 
 ## Open Source Projects Used
 - I plan to use the following open source projects/packages:
@@ -51,7 +51,7 @@
 
 ## Source Code Organization
 - **Main System Repository**: [Link to repository](https://github.com/cu-ecen-aeld/final-project-Dexatr)
-- **Buildroot Latest Release**: [Link to releases](https://buildroot.org/download.html)
+- **Yocto Latest Release**: [Link to releases](https://www.yoctoproject.org/development/releases/)
 
 ## Schedule Page
 Link to [Schedule Page](https://github.com/users/Dexatr/projects/1/views/1)
